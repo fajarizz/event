@@ -154,7 +154,7 @@ export default function Home() {
             const diff = target - now
             const isPast = diff <= 0
             return (
-              <div key={e.id} className="p-4 border rounded-lg bg-gray-50">
+              <div key={e.id} className="p-4 border rounded-lg bg-background">
                 <div className="flex items-center justify-between gap-4">
                   <div>
                     <div className="font-semibold">{e.event}</div>
